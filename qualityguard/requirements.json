@@ -1,0 +1,14 @@
+{
+  "id": "DEMO-101",
+  "title": "Synthetic gateway dashboard",
+  "criteria": [
+    {
+      "id": "AC-1",
+      "text": "An online gateway displays Online."
+    },
+    {
+      "id": "AC-2",
+      "text": "An offline gateway has a disabled Reboot button."
+    }
+  ]
+}
